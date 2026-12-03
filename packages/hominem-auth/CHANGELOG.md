@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0
+
+- `SignInView` is restyled onto the studio's sand identity: the Monotone die-cut mark and Hominem
+  wordmark, the token palette (`PontiTokens`), 12pt control radius, the email hint ladder, six
+  code tiles behind one hidden field, a sand chip that fills with `primary` once the address or
+  code is usable, and inline errors above the button.
+- The step's words follow `docs/auth-surfaces.md`: **Sign in**, **Email address**,
+  **Send me a code**, **Verify**, **Resend code** / **Change email**.
+- `PontiTokens` and `HominemMark` ship in `HominemAuthUI`; the token file will be replaced by the
+  generated one with the same shape.
+
 ## 0.2.0
 
 - `getSession()` tells a finished session (401/403, or a 200 with no session: cleared, returns
