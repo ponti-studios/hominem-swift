@@ -55,7 +55,13 @@ let package = Package(
     .target(
       name: "HominemAuthUI",
       dependencies: ["HominemAuth"],
-      path: "packages/hominem-auth/Sources/HominemAuthUI"
+      path: "packages/hominem-auth/Sources/HominemAuthUI",
+      resources: [.process("Resources")]
+    ),
+    .testTarget(
+      name: "HominemAuthUITests",
+      dependencies: ["HominemAuthUI"],
+      path: "packages/hominem-auth/Tests/HominemAuthUITests"
     ),
     .testTarget(
       name: "HominemAuthTests",
